@@ -1,8 +1,45 @@
-# Muse AI Animation Skills
+# Muse AI Animation Skills — Animated Film and Video Production
 
-Seven reusable skills for **Muse AI**, a personal agent for producing animated films and videos. The pack covers story development, visual design, storyboards, animation, sound, editing, and final delivery, with shared production state for long projects and revisions.
+**AI animation skills for creating animated films and videos with AI agents.** This public skill pack gives Muse AI seven coordinated workflows for screenwriting, character design, storyboarding, 2D/3D animation, voiceovers, sound design, video editing, and final delivery. It includes reusable production templates and a Python project helper for consistent characters, exact shot timing, and resumable film projects.
 
 Muse is the agent's name. These workflows do not depend on a public service named Muse or a proprietary Muse API. Rendering uses the image, video, speech, music, animation, and editing tools available to the agent.
+
+**Explore:** [Included skills](#skills) · [Install](#install-the-skills) · [Example prompt](#start-an-animation-project) · [Project helper](#production-records-and-helper) · [Production rules](#shared-production-rules)
+
+## Install the skills
+
+### Install with the Skills CLI
+
+With Node.js and npm available, run:
+
+```bash
+npx skills add sherazkhanbaloch/muse-ai-animation-skills
+```
+
+Choose the skills and target agent in the installer's interactive prompts. To inspect the available skills first:
+
+```bash
+npx skills add sherazkhanbaloch/muse-ai-animation-skills --list
+```
+
+To select all seven skills while choosing the target agent interactively:
+
+```bash
+npx skills add sherazkhanbaloch/muse-ai-animation-skills --skill '*'
+```
+
+These commands follow the [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md). The pack uses the supported `skills/<name>/SKILL.md` layout. Installer support and media-generation capabilities depend on the chosen agent environment.
+
+### Download or use a custom agent
+
+You can also clone the repository or use GitHub's **Code → Download ZIP** option:
+
+```bash
+git clone https://github.com/sherazkhanbaloch/muse-ai-animation-skills.git
+cd muse-ai-animation-skills
+```
+
+For a custom Muse agent, load the director's `SKILL.md` as production instructions and make the specialist instructions and referenced resources available by skill name. Preserve each complete skill folder so its templates, references, icons, and helper scripts remain accessible. The `agents/openai.yaml` files provide optional host metadata; other agents can use the Markdown instructions and bundled resources directly.
 
 ## Skills
 
@@ -18,16 +55,9 @@ Muse is the agent's name. These workflows do not depend on a public service name
 
 Each skill contains a `SKILL.md`, agent metadata, and the references or reusable templates needed for that role. The director also includes a Python helper for project records and timing validation.
 
-## Use the pack with Muse
+## Start an animation project
 
-Clone the repository:
-
-```bash
-git clone https://github.com/sherazkhanbaloch/muse-ai-animation-skills.git
-cd muse-ai-animation-skills
-```
-
-If the agent runtime supports `SKILL.md` packages, install the individual directories under `skills/` through that runtime's documented mechanism. Otherwise, load the director's `SKILL.md` as production instructions and make the specialist instructions and referenced resources available to the agent. Discover specialists by the `name` in their frontmatter; avoid depending on installation-specific directory names.
+Use **Muse Animation Director** for a full production, or choose a specialist for a focused task. Discover specialists by the `name` in their frontmatter; avoid depending on installation-specific directory names.
 
 Start a project with a brief such as:
 
