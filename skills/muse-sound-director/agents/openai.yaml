@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse Sound Director
+  short_description: Create dialogue, music, and animation sound
+  default_prompt: Use $muse-sound-director to produce dialogue, sound effects, music
+    cues, and an aligned audio mix for my animated film.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

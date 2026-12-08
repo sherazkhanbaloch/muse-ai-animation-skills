@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "template": true,
+  "id": "ASSET001",
+  "entity_id": "CHR001",
+  "variant": "base",
+  "kind": "character_reference",
+  "version": 1,
+  "design_version": 1,
+  "status": "planned",
+  "path": null,
+  "resource_id": null,
+  "width": null,
+  "height": null,
+  "format": null,
+  "source_asset_ids": [],
+  "generation": {
+    "tool": null,
+    "model": null,
+    "prompt": null,
+    "settings": {},
+    "created_at": null
+  },
+  "review": {
+    "inspected": false,
+    "reviewer": null,
+    "method": null,
+    "findings": [],
+    "remaining_issues": []
+  },
+  "production_readiness": "concept_specification",
+  "user_approval": null,
+  "source_and_use_notes": [],
+  "dependent_shot_ids": []
+}

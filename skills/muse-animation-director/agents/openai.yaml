@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse Animation Director
+  short_description: Direct complete animated films and videos
+  default_prompt: Use $muse-animation-director to produce an animated film from my
+    brief, coordinating story, visuals, animation, sound, editing, and delivery.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

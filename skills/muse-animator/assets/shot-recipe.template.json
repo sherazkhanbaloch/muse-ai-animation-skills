@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "artifact_type": "animation_shot_sidecar",
+  "role": "animation",
+  "project_id": "PROJECT_ID",
+  "shot_id": "SQ001_SC001_SH001",
+  "revision": "v001",
+  "status": "planned",
+  "fps": {
+    "num": 24,
+    "den": 1
+  },
+  "duration_frames": 144,
+  "transition_in_frames": 0,
+  "handles_frames": {
+    "head": 0,
+    "tail": 0
+  },
+  "source_versions": {
+    "screenplay": null,
+    "visual_bible": null,
+    "storyboard": null,
+    "dialogue": null
+  },
+  "affected_ids": [
+    "SQ001_SC001_SH001"
+  ],
+  "reference_assets": [],
+  "character_ids": [
+    "CHR001"
+  ],
+  "location_id": "LOC001",
+  "prop_ids": [],
+  "story_purpose": "REPLACE",
+  "visual_style": "REPLACE",
+  "entering_state": {},
+  "action_beats": [
+    {
+      "local_frame": 0,
+      "action": "REPLACE_WITH_INITIAL_POSE"
+    },
+    {
+      "local_frame": 72,
+      "action": "REPLACE_WITH_MAIN_ACTION"
+    },
+    {
+      "local_frame": 143,
+      "action": "REPLACE_WITH_FINAL_POSE"
+    }
+  ],
+  "leaving_state": {},
+  "camera": {
+    "start_composition": "REPLACE",
+    "movement": "REPLACE",
+    "end_composition": "REPLACE"
+  },
+  "audio": {
+    "dialogue_cue_ids": [],
+    "selected_dialogue_path": null,
+    "lip_sync_required": false,
+    "native_audio_treatment": "undecided"
+  },
+  "tool_neutral_prompt": "REPLACE_WITH_A_COHERENT_SHOT_DESCRIPTION",
+  "constraints": [],
+  "review_criteria": [],
+  "retry_limit": null,
+  "takes": [],
+  "selected_take": null,
+  "review_findings": [],
+  "artifacts": [],
+  "proposed_manifest_updates": [],
+  "checks": [],
+  "open_issues": [],
+  "next_actions": [],
+  "user_approval": null
+}

@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse Storyboard Artist
+  short_description: Plan cinematic shots and timed animatics
+  default_prompt: Use $muse-storyboard-artist to turn my screenplay into a storyboard,
+    shot list, and timed animatic.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

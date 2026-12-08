@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "template": true,
+  "project_id": "replace-project-id",
+  "script_version": 1,
+  "fps": {"num": 24, "den": 1},
+  "target_frames": 1440,
+  "timing_basis": "writing_estimate",
+  "characters": [],
+  "locations": [],
+  "props": [],
+  "sequences": [],
+  "scenes": [],
+  "setups_and_payoffs": [],
+  "pronunciation": [],
+  "assumptions": [],
+  "decisions": [],
+  "revision_impacts": [],
+  "open_questions": [],
+  "last_completed_scene_id": null,
+  "next_action": "Replace template values and establish the story contract."
+}

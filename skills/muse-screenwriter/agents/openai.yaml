@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse Screenwriter
+  short_description: Write timed screenplays for animation
+  default_prompt: Use $muse-screenwriter to develop my idea into a timed animation
+    screenplay with clear scene goals and production notes.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "muse-project",
+    "title": "Untitled animation",
+    "language": "en",
+    "style": "unspecified",
+    "mode": "planning",
+    "status": "brief",
+    "fps": {"num": 24, "den": 1},
+    "target_frames": 1440,
+    "width": 1920,
+    "height": 1080,
+    "audio_sample_rate": 48000
+  },
+  "stages": {
+    "brief": "pending", "screenplay": "pending", "visuals": "pending",
+    "storyboard": "pending", "animatic": "pending", "animation": "pending",
+    "audio": "pending", "edit": "pending", "qa": "pending", "delivery": "pending"
+  },
+  "capabilities": [],
+  "budget": {"currency": null, "max_cost": null, "spent": 0, "max_retries_per_shot": 2},
+  "decisions": [],
+  "assets": [],
+  "shots": [],
+  "audio": [],
+  "deliverables": []
+}

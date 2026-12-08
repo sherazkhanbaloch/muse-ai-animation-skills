@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse Animator
+  short_description: Animate consistent shots with available tools
+  default_prompt: Use $muse-animator to produce and review animation shots from the
+    approved storyboard and visual references.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

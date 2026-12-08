@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse Visual Development
+  short_description: Keep characters and worlds visually consistent
+  default_prompt: Use $muse-visual-development to design consistent characters, locations,
+    props, and an animation style bible.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse Film Editor
+  short_description: Assemble, check, and export animated films
+  default_prompt: Use $muse-film-editor to edit my rendered shots and audio into a
+    complete film with captions, quality checks, and verified exports.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
