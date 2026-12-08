@@ -1,0 +1,14 @@
+{
+  "provider": null,
+  "property": null,
+  "report": null,
+  "search_type": null,
+  "aggregation": null,
+  "timezone": null,
+  "filters": {},
+  "coverage": null,
+  "start_date": null,
+  "end_date": null,
+  "complete": false,
+  "notes": "Replace nulls with actual export metadata. Complete means dates are finalized; coverage describes whether supplied rows are a subset."
+}

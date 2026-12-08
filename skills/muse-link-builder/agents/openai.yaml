@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse Link Builder
+  short_description: Run backlink campaigns from files and verify placements
+  default_prompt: Use $muse-link-builder to import my backlink opportunity file, execute
+    the authorized campaign, and report verified placements and pending actions.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

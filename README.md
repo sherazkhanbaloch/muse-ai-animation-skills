@@ -1,139 +1,121 @@
-# Muse AI Animation Skills — Animated Film and Video Production
+# Muse & Dot AI Skills and Agents
 
-**AI animation skills for creating animated films and videos with AI agents.** This public skill pack gives Muse AI seven coordinated workflows for screenwriting, character design, storyboarding, 2D/3D animation, voiceovers, sound design, video editing, and final delivery. It includes reusable production templates and a Python project helper for consistent characters, exact shot timing, and resumable film projects.
+**33 reusable AI agent skills for animated films, video production, complete SEO, backlink campaigns, and customer support.** Build Muse workflows for screenwriting, animation, editing, on-page and technical SEO, AEO/GEO, programmatic SEO, and link building. Configure Dot for website-grounded support across WhatsApp, Tawk.to, and Outlook, with mobile, desktop, and browser handoffs.
 
-Muse is the agent's name. These workflows do not depend on a public service named Muse or a proprietary Muse API. Rendering uses the image, video, speech, music, animation, and editing tools available to the agent.
+This repository began as the Muse animation pack and now hosts the combined Muse and Dot collection. Muse and Dot are agent roles that use the tools available in your chosen environment.
 
-**Explore:** [Included skills](#skills) · [Install](#install-the-skills) · [Example prompt](#start-an-animation-project) · [Project helper](#production-records-and-helper) · [Production rules](#shared-production-rules)
+**Explore:** [Skill catalog](CATALOG.md) · [Agent entry points](agents/README.md) · [Install](#installation) · [Combined workflows](docs/workflows.md) · [Contribute](CONTRIBUTING.md)
 
-## Install the skills
+## What is included
 
-### Install with the Skills CLI
+| Suite | Skills | Coverage | Start here |
+| --- | ---: | --- | --- |
+| Muse animation | 7 | Story, screenplay, character design, visual development, storyboards, animation, voices, sound, editing, and film delivery | [Animation Agent](agents/muse-animation-agent.md) |
+| Muse SEO | 19 | Keyword research, content, on-page, technical, performance, structured data, AEO/GEO, programmatic, off-page, local, ecommerce, international, media, analytics, migrations, recovery, audits, and orchestration | [SEO Agent](agents/muse-seo-agent.md) |
+| Muse Link Builder | Included in SEO | Backlink-file import, prospect qualification, authorized submissions, outreach preparation, resumable action queues, and public-placement evidence | [Link Builder Agent](agents/muse-link-builder-agent.md) |
+| Dot customer support | 7 | Shared product knowledge, owner approval, regular and business WhatsApp, Tawk.to live support, Outlook drafts, and cross-device operations | [Support Agent](agents/dot-support-agent.md) |
 
-Use Node.js **22.20 or newer** with npm, then run this command from your project directory. See the [current CLI requirements](https://github.com/vercel-labs/skills#install-a-skill):
+The distribution contains **33 complete skill folders** and **four agent configuration guides**. Agent guides provide starting prompts, routing, inputs, outputs, and completion criteria. Your runtime supplies tools, accounts, authentication, persistence, and any background worker.
 
-```bash
-npx skills add sherazkhanbaloch/muse-ai-animation-skills
-```
+## Installation
 
-Choose the skills and target agent in the installer's interactive prompts. To inspect the available skills first:
+### Skills CLI
+
+The [Skills CLI](https://github.com/vercel-labs/skills#install-a-skill) currently requires **Node.js 22.20 or newer** with npm. From your project directory, inspect or install the collection:
 
 ```bash
 npx skills add sherazkhanbaloch/muse-ai-animation-skills --list
+npx skills add sherazkhanbaloch/muse-ai-animation-skills
 ```
 
-To select all seven skills while choosing the target agent interactively:
+Choose the skills and supported target agent in the interactive prompts. To select Muse Link Builder explicitly:
 
 ```bash
-npx skills add sherazkhanbaloch/muse-ai-animation-skills --skill '*'
+npx skills add sherazkhanbaloch/muse-ai-animation-skills --skill muse-link-builder
 ```
 
-These commands follow the [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md). The pack uses the supported `skills/<name>/SKILL.md` layout. Installer support and media-generation capabilities depend on the chosen agent environment.
+See the [official CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for current options and supported agents. Installing instructions does not provision the services used by those instructions.
 
-### Download or use a custom agent
+### Included Python installer
 
-You can also clone the repository or use GitHub's **Code → Download ZIP** option:
+Clone the repository and inspect the catalog. The packaging tools require **Python 3.10+** and use the standard library:
 
 ```bash
 git clone https://github.com/sherazkhanbaloch/muse-ai-animation-skills.git
 cd muse-ai-animation-skills
+python scripts/validate_catalog.py
+python scripts/install.py --list
 ```
 
-For a custom Muse agent, load the director's `SKILL.md` as production instructions and make the specialist instructions and referenced resources available by skill name. Preserve each complete skill folder so its templates, references, icons, and helper scripts remain accessible. The `agents/openai.yaml` files provide optional host metadata; other agents can use the Markdown instructions and bundled resources directly.
+Choose a skill directory documented by your self-managed agent runtime. Replace the destination below with an actual absolute path outside this repository:
 
-## Skills
+```bash
+python scripts/install.py --group all --destination /path/to/my-agent/skills --dry-run
+python scripts/install.py --group all --destination /path/to/my-agent/skills
+```
 
-| Skill | Responsibilities |
+Select `animation`, `seo`, or `support` instead of `all`, or use repeatable `--skill` options. The installer copies complete folders, verifies catalog checksums, preserves identical installations, and refuses conflicting files. It performs no external service actions.
+
+For ChatGPT's managed personal skills, use the host's supported skill-management workflow with the complete folders. The copy installer is for self-managed directories and does not register skills in ChatGPT's Skills UI. See [installation and compatibility](docs/installation.md) and [installer reference](docs/installer-reference.md).
+
+## Start an agent
+
+Load an [agent guide](agents/README.md), make its corresponding skill suite available, and supply your real task and available tools. Preserve every skill's referenced templates, scripts, and references.
+
+### Animated films and videos
+
+> Use muse-animation-director to create a three-minute animated short about a small robot repairing a kite. Use a warm family tone, English dialogue, 1920×1080 framing, and 24 fps. Develop the screenplay, consistent characters, storyboards, animation, soundtrack, captions, and final edit. Save progress and identify any missing production capability precisely.
+
+### Complete SEO program
+
+> Use muse-seo-director to assess https://example.com for technical, content, on-page, off-page, AEO/GEO, and programmatic SEO opportunities. Start from the exports and access I provide. Produce evidence, priorities, reviewable changes, acceptance checks, and a practical implementation plan.
+
+### Backlink-file campaign
+
+> Use muse-link-builder to process my attached backlink opportunity file for https://example.com. Check relevance and existing placements, prepare accurate content, execute actions within my campaign scope, and save a resumable queue. Keep outreach as drafts unless sending is explicitly authorized. Report public links separately from submissions and moderation.
+
+### Customer support
+
+> Use dot-support-director to build support knowledge from my approved website and review the connected customer channels. Prepare grounded replies, apply the existing WhatsApp and Tawk.to authority, and save Outlook replies as unsent drafts. Keep case state consistent across the supported mobile, desktop, and browser paths.
+
+Replace example domains and supply the business facts, production brief, campaign scope, or channel configuration needed for the task.
+
+## Persistent projects and verification
+
+The collection includes production manifests, SEO project records, backlink campaign queues, review templates, and deterministic helpers. Keep projects and customer data outside the skill folders and this public repository.
+
+- **Animation:** retain stable shot/asset IDs, exact frame timing, selected takes, audio, exports, and actual media-review evidence.
+- **SEO:** retain source dates, scope, observed findings, implementation decisions, acceptance checks, and measured outcomes.
+- **Link building:** preserve imported rows, duplicates, exact action payloads, receipts, uncertain attempts, moderation, and dated public-link evidence.
+- **Support:** preserve account/channel identity, grounded facts, exact reply approvals, draft IDs, delivery receipts, and human handoffs.
+
+A prepared draft, attempted action, provider receipt, and verified outcome remain distinct. Live rendering, publishing, messages, and monitoring use real authorized tools. Continuous work requires a configured scheduler or running worker. Outlook remains a draft workflow in this collection; the channel-specific skills define WhatsApp and Tawk.to authorization.
+
+## Repository layout
+
+| Path | Contents |
 | --- | --- |
-| [Muse Animation Director](skills/muse-animation-director/SKILL.md) | Coordinate the complete project, select a production route, manage dependencies, track state, and verify completion. Start here for a complete film. |
-| [Muse Screenwriter](skills/muse-screenwriter/SKILL.md) | Develop stories, treatments, complete screenplays, dialogue, character arcs, scene timing, and story continuity. |
-| [Muse Visual Development](skills/muse-visual-development/SKILL.md) | Define consistent characters, locations, props, style bibles, reference assets, and design versions. |
-| [Muse Storyboard Artist](skills/muse-storyboard-artist/SKILL.md) | Plan shots, camera work, staging, continuity, panels, timing, and animatics. |
-| [Muse Animator](skills/muse-animator/SKILL.md) | Produce and repair shots using available generative video, 2D, 3D, or compositing tools; review actual takes. |
-| [Muse Sound Director](skills/muse-sound-director/SKILL.md) | Direct dialogue, character voices, pronunciation, music, effects, ambience, localization, and mixes. |
-| [Muse Film Editor](skills/muse-film-editor/SKILL.md) | Conform media, assemble edits, create captions and variants, export films, and check actual outputs. |
+| [skills/](skills/) | All 33 complete, portable skill folders |
+| [agents/](agents/) | Four agent entry points and shared setup guidance |
+| [CATALOG.md](CATALOG.md) | Browseable skill descriptions and direct links |
+| [catalog.json](catalog.json) | Machine-readable groups, inventory, and SHA-256 checksums |
+| [docs/](docs/) | Installation, compatibility, and cross-agent workflows |
+| [scripts/](scripts/) | Offline distribution validator and selective installer |
+| [tests/](tests/) | Packaging tests for selection, integrity, conflicts, and recovery |
 
-Each skill contains a `SKILL.md`, agent metadata, and the references or reusable templates needed for that role. The director also includes a Python helper for project records and timing validation.
+## Validation and maintenance
 
-## Start an animation project
+The initial combined release preserves all **271 source skill files**. All 33 source packages passed structural validation. The packaging validator checks catalog membership, file hashes, relative resources, icon paths, and Python syntax. The installer has offline tests for selective installation, no-op reinstall, conflicts, unsafe paths, tampering, and rollback.
 
-Use **Muse Animation Director** for a full production, or choose a specialist for a focused task. Discover specialists by the `name` in their frontmatter; avoid depending on installation-specific directory names.
-
-Start a project with a brief such as:
-
-> Muse AI, create a three-minute 2D animated short about a small robot repairing a child's kite. Use English dialogue, a warm family tone, 1920×1080 landscape framing, and 24 fps. Develop the complete story, consistent characters, storyboards, animation, soundtrack, captions, and final edit. Use the connected tools and authorized resources, preserve progress, and identify any missing production capability precisely.
-
-For a feature or episode, specify the intended runtime, audience, premise, style, language, delivery format, and available resources. The director preserves that scope and organizes the work into sequences, scenes, and shots.
-
-## Production records and helper
-
-The helper requires **Python 3** and uses only the standard library. It manages production metadata, exact frame arithmetic, and file checks. Rendering and audiovisual review run through the agent's connected tools.
-
-Initialize a project outside the installed skill folders:
+Run the checks before contributing:
 
 ```bash
-python3 skills/muse-animation-director/scripts/film_manifest.py init projects/my-film \
-  --title "My Animated Film" \
-  --seconds 180 \
-  --fps 24 \
-  --language en
+python scripts/validate_catalog.py
+python -B -m unittest discover -s tests -p 'test_packaging.py' -v
 ```
 
-The command creates `production.json` and working folders for story, visuals, boards, shots, audio, editing, exports, and production records. It refuses to overwrite an existing manifest. Runtime and frame rate accept rational values, for example `--fps 24000/1001`; the target is aligned once to a whole number of frames.
+Packaging validation establishes distribution integrity. Service access and task outcomes require the checks in each skill. Provider features and policies can change; consult the primary sources linked in the relevant skill before acting.
 
-Check a project record:
+## License
 
-```bash
-python3 skills/muse-animation-director/scripts/film_manifest.py validate projects/my-film/production.json
-```
-
-After defining the shot list, check its exact runtime:
-
-```bash
-python3 skills/muse-animation-director/scripts/film_manifest.py validate projects/my-film/production.json --timing
-```
-
-Export a shot sheet and inspect progress:
-
-```bash
-python3 skills/muse-animation-director/scripts/film_manifest.py shot-sheet projects/my-film/production.json \
-  --output projects/my-film/production/shot-sheet.csv
-
-python3 skills/muse-animation-director/scripts/film_manifest.py status projects/my-film/production.json
-```
-
-The shot-sheet command refuses to overwrite an existing CSV unless `--overwrite` is supplied.
-
-Before delivering real finished media, run the stronger declared-state and file check:
-
-```bash
-python3 skills/muse-animation-director/scripts/film_manifest.py validate projects/my-film/production.json --delivery
-```
-
-Delivery validation checks locked shot selections, source coverage, actual nonempty paths, reviewed active audio, declared export specifications, and recorded QA. It does not decode, watch, or hear the film. Perform the media probe and audiovisual review described by the editor and sound skills before recording those checks as complete.
-
-## Shared production rules
-
-- Keep one authoritative `production.json`; let the director merge specialist sidecars sequentially.
-- Preserve stable sequence, scene, shot, character, location, prop, asset, take, and audio IDs.
-- Use integer frame positions and a rational frame rate. A shot's visible duration includes its transition participation; source handles are additional reserve footage.
-- Calculate timeline length as the sum of shot durations minus incoming overlaps.
-- Version designs, dialogue, selected takes, and edits. Rebuild only the outputs affected by an upstream change.
-- Distinguish planned work, actual generated media, agent review, explicit user approval, and final delivery.
-- Preserve job IDs and completed outputs so interrupted work can resume without duplicate submissions.
-
-Read the complete [production contract](skills/muse-animation-director/references/production-contract.md) before adding fields or updating shared state. The [rendering adapters](skills/muse-animation-director/references/rendering-adapters.md) and [production scale guide](skills/muse-animation-director/references/production-scale.md) explain tool selection, long films, resource limits, and revisions.
-
-## Templates and supported workflows
-
-The pack includes creative briefs, screenplay and story-state templates, visual bibles, asset records, storyboard panels, shot recipes, capability records, dialogue and sound cue sheets, mix profiles, edit decision sheets, delivery profiles, and QA reports.
-
-Workflows cover narrative shorts, feature films, episodes, explainers, advertisements, trailers, music videos, and social videos. Visual approaches include drawn or rigged 2D, 3D, anime, stop-motion-inspired work, motion graphics, and hybrids, subject to the tools and assets available for production.
-
-When a required generator, renderer, audio tool, or editor is unavailable, Muse can complete the executable production package and record the exact missing dependency. Media outputs are reported as rendered only after real files exist and have received the relevant checks.
-
-## Validation
-
-The seven original skill packages were structurally validated. Development checks exercised a complete 60-second production handoff, an edit revision with overlapping transitions and insufficient source handles, and helper cases covering rational frame rates, exact timing, invalid records, unsafe paths, missing media, source coverage, and delivery declarations.
-
-Keep production media, credentials, and local working projects outside the versioned skill pack. The repository's ignore rules exclude the example `projects/` directory and common Python/cache files.
+The repository's authored code, instructions, and templates are available under the [MIT License](LICENSE). External services, linked documentation, models, media, and third-party assets retain their own terms. No credentials, customer records, or generated client projects belong in this distribution.

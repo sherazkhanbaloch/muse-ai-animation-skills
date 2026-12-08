@@ -1,0 +1,14 @@
+interface:
+  display_name: Dot Owner Approval
+  short_description: Review and enforce exact-message owner approvals
+  default_prompt: Use $dot-owner-approval to prepare a mobile-friendly review of a
+    proposed customer reply.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

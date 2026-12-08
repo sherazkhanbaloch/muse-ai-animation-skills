@@ -1,0 +1,1 @@
+hypothesis_id,incident_id,hypothesis,observed_pattern,supporting_evidence_ids,counter_evidence_ids,discriminating_test,expected_observation_if_true,scope,sample_size,limitations,owner,test_result,status,next_action

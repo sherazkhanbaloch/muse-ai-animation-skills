@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse SEO Recovery
+  short_description: Diagnose search traffic drops and plan recovery
+  default_prompt: Use $muse-seo-recovery to diagnose my organic traffic drop and prepare
+    an evidence-based recovery plan.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

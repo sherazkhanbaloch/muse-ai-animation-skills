@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse Ecommerce SEO
+  short_description: Optimize product, category, variant, and shopping SEO
+  default_prompt: Use $muse-ecommerce-seo to audit my store and prioritize ecommerce
+    SEO improvements.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

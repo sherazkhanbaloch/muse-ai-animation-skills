@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse SEO Director
+  short_description: Coordinate evidence-led SEO strategy and delivery
+  default_prompt: Use $muse-seo-director to build an SEO plan and coordinate the right
+    specialist skills.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

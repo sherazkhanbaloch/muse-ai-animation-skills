@@ -1,0 +1,21 @@
+# SEO experiment plan
+
+- Experiment ID and preregistration date:
+- Falsifiable hypothesis and proposed mechanism:
+- Treatment change and version:
+- Unit of assignment and analysis:
+- Treatment/control URL or cluster records:
+- Assignment/matching method and pre-trend checks:
+- Primary metric and minimum meaningful effect:
+- Guardrail metrics and rollback thresholds:
+- Sample-size/power method and actual baseline inputs:
+- Crawl/exposure readiness criteria:
+- Duration, seasonality, exclusions, stopping rule:
+- Interference/contamination risks:
+- Exact implementation and rollback artifact:
+- Existing authorization and remaining approval, if any:
+- Fidelity verification evidence:
+- Analysis method and uncertainty reporting:
+- Deviations and concurrent changes:
+- Result: adopt / reject / inconclusive / invalid implementation
+- Scope of inference and rollout decision:

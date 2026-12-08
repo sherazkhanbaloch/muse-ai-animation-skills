@@ -1,0 +1,49 @@
+{
+  "example_only": true,
+  "channel": "whatsapp",
+  "account_type": "whatsapp_business_platform",
+  "transport": "cloud_api",
+  "mode": "draft_then_owner_approval",
+  "account_ref": "example-business-account",
+  "conversation_ref": "example-conversation-17",
+  "conversation_snapshot_ref": "example-snapshot-4",
+  "recipient": {
+    "provider_identifier_type": "opaque_customer_id",
+    "provider_identifier": "example-recipient-17",
+    "display_name": "Example customer"
+  },
+  "draft": {
+    "id": "example-draft-17",
+    "version": 1,
+    "reply_to_message_ref": "example-inbound-message-17",
+    "message_type": "text",
+    "text": "Thanks for your message. Which product would you like help with?",
+    "attachments": [],
+    "links": [],
+    "template": null
+  },
+  "internal_review": {
+    "intent": "Clarify the product before answering",
+    "knowledge_evidence_refs": [],
+    "unresolved_facts": ["Customer has not identified the product"],
+    "service_window_state": "not_checked",
+    "customer_contact_eligibility": "not_checked"
+  },
+  "approval": {
+    "status": "not_requested",
+    "verified_owner_ref": null,
+    "trusted_surface_ref": null,
+    "approval_id": null,
+    "approved_payload_digest": null,
+    "approved_at": null,
+    "expires_at": null,
+    "revoked_at": null,
+    "single_use": true
+  },
+  "send": {
+    "state": "not_started",
+    "reservation_ref": null,
+    "provider_message_id": null,
+    "observed_delivery_state": null
+  }
+}

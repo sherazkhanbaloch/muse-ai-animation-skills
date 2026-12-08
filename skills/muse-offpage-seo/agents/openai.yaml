@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse Off-Page SEO
+  short_description: Earn relevant coverage and assess backlink quality
+  default_prompt: Use $muse-offpage-seo to build an off-page SEO plan with qualified
+    prospects and outreach drafts.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

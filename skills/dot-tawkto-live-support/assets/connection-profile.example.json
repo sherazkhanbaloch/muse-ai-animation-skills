@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "provider": "tawk.to",
+  "enabled": false,
+  "property_id": null,
+  "allowed_domains": [],
+  "credential_secret_reference": null,
+  "mode": "draft",
+  "transport": {
+    "kind": "unconfigured",
+    "connector_reference": null,
+    "runtime_reference": null,
+    "running": false,
+    "last_verified_at": null
+  },
+  "capabilities": {
+    "read_live_messages": "unverified",
+    "read_history": "unverified",
+    "observe_visitors": "unverified",
+    "send_agent_reply": "unverified",
+    "transfer_conversation": "unverified",
+    "create_ticket": "unverified"
+  },
+  "authorization": {
+    "owner_identity_reference": null,
+    "standing_scope_reference": null,
+    "send_allowed": false,
+    "proactive_outreach_allowed": false,
+    "transaction_actions_allowed": false,
+    "knowledge_base_publish_allowed": false
+  },
+  "knowledge": {
+    "catalog_reference": null,
+    "coverage_report_reference": null,
+    "last_refreshed_at": null,
+    "customer_record_system_reference": null
+  },
+  "shared_state": {
+    "conversation_store_reference": null,
+    "draft_store_reference": null,
+    "ownership_store_reference": null,
+    "approval_store_reference": null,
+    "send_ledger_reference": null
+  },
+  "device_acceptance": {
+    "ios": "not_tested",
+    "android": "not_tested",
+    "windows": "not_tested",
+    "macos": "not_tested",
+    "desktop_browser": "not_tested",
+    "mobile_browser": "not_tested",
+    "cross_device_handoff": "not_tested",
+    "offline_recovery": "not_tested"
+  },
+  "native_ai_assist": {
+    "selected": false,
+    "activation_verified": false,
+    "allowed_channels": [
+      "website_live_chat"
+    ],
+    "whatsapp_auto_reply_allowed": false,
+    "handoff_tested": false
+  },
+  "escalation": {
+    "team_reference": null,
+    "business_hours_reference": null,
+    "timezone": null,
+    "offline_fallback_reference": null
+  },
+  "retention_policy_reference": null,
+  "capability_evidence": []
+}

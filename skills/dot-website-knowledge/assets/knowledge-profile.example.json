@@ -1,0 +1,71 @@
+{
+  "example_only": true,
+  "profile_status": "unconfigured",
+  "business_ref": null,
+  "knowledge_store_ref": null,
+  "knowledge_version": null,
+  "source_scope": {
+    "entry_urls": [],
+    "allowed_origins": [],
+    "allowed_path_prefixes": [],
+    "excluded_paths": [],
+    "approved_document_refs": [],
+    "authorized_catalog_connection_refs": [],
+    "languages": [],
+    "regions": [],
+    "currencies": [],
+    "scope_basis_ref": null,
+    "check_redirect_scope": true,
+    "honor_robots_rules": true,
+    "authenticated_access_mode": "approved_connector_or_export_only",
+    "perform_checkout_actions": false
+  },
+  "required_categories": [
+    "products",
+    "variants",
+    "pricing",
+    "stock_statements",
+    "shipping_regions",
+    "returns",
+    "warranties",
+    "billing_policies",
+    "faqs",
+    "manuals",
+    "support_contacts"
+  ],
+  "coverage": {
+    "discovery_status": "not_started",
+    "denominator_description": "discovered_eligible_inventory_only",
+    "discovered": 0,
+    "fetched": 0,
+    "extracted": 0,
+    "excluded": 0,
+    "blocked": 0,
+    "failed": 0,
+    "pending": 0,
+    "coverage_ratio": null,
+    "category_counts": {},
+    "known_gaps": ["No website or approved source has been configured"]
+  },
+  "freshness": {
+    "policy_ref": null,
+    "volatile_claims_require_current_authoritative_api": true,
+    "refresh_mode": "manual",
+    "scheduler_or_trigger_ref": null,
+    "last_attempt_at": null,
+    "last_successful_refresh_at": null,
+    "next_run_at": null,
+    "invalidate_affected_unsent_drafts": true
+  },
+  "multidevice": {
+    "authoritative_store": "shared_versioned_service",
+    "offline_cache_authoritative": false,
+    "revalidate_version_before_send": true
+  },
+  "private_operational_data": {
+    "include_in_public_knowledge_index": false,
+    "order_lookup_connection_ref": null,
+    "inventory_lookup_connection_ref": null,
+    "pricing_lookup_connection_ref": null
+  }
+}

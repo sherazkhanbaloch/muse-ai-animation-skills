@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "enabled": false,
+  "configuration_status": "design_only",
+  "executing_dot_identity_reference": null,
+  "owner_identity_reference": null,
+  "connection_discovery_complete": false,
+  "channels": {
+    "whatsapp": {
+      "enabled": false,
+      "account_reference": null,
+      "adapter_reference": null,
+      "mode": "draft",
+      "send_authority": "owner_approval_required",
+      "capability_evidence": []
+    },
+    "tawkto": {
+      "enabled": false,
+      "account_reference": null,
+      "adapter_reference": null,
+      "mode": "draft",
+      "send_authority": "not_granted",
+      "live_agent_transport": "unverified",
+      "capability_evidence": []
+    },
+    "outlook": {
+      "enabled": false,
+      "account_reference": null,
+      "adapter_reference": null,
+      "mode": "read_and_draft",
+      "send_authority": "not_granted",
+      "provider_draft_sync": "not_tested",
+      "capability_evidence": []
+    }
+  },
+  "runtime": {
+    "kind": "not_deployed",
+    "service_reference": null,
+    "running": false,
+    "heartbeat_reference": null,
+    "last_verified_at": null,
+    "continuous_monitoring_verified": false
+  },
+  "stores": {
+    "event_store_reference": null,
+    "conversation_store_reference": null,
+    "draft_store_reference": null,
+    "knowledge_store_reference": null,
+    "approval_store_reference": null,
+    "dispatch_ledger_reference": null,
+    "secret_store_reference": null
+  },
+  "controls": {
+    "interface_kind": "unimplemented",
+    "authenticated_console_reference": null,
+    "trusted_chatgpt_action_reference": null,
+    "notification_channel_reference": null,
+    "get_requests_are_read_only": true,
+    "server_enforces_authorization": true,
+    "global_sends_paused": true
+  },
+  "delivery": {
+    "deduplication_reference": null,
+    "conversation_lease_reference": null,
+    "retry_policy_reference": null,
+    "failed_event_queue_reference": null,
+    "subscription_renewal_reference": null,
+    "recovery_policy_reference": null,
+    "uncertain_send_policy": "reconcile_before_retry",
+    "exactly_once_delivery_claimed": false
+  },
+  "knowledge": {
+    "active_revision": null,
+    "coverage_reference": null,
+    "refresh_policy_reference": null
+  },
+  "device_acceptance": {
+    "ios": "not_tested",
+    "android": "not_tested",
+    "windows": "not_tested",
+    "macos": "not_tested",
+    "mobile_browser": "not_tested",
+    "desktop_browser": "not_tested",
+    "phone_to_desktop_edit": "not_tested",
+    "simultaneous_approval": "not_tested",
+    "offline_recovery": "not_tested",
+    "closed_clients_worker_continuity": "not_tested",
+    "human_takeover": "not_tested",
+    "outlook_native_draft_sync": "not_tested"
+  },
+  "test_send_authorization_reference": null,
+  "retention_policy_reference": null,
+  "verification_evidence": []
+}

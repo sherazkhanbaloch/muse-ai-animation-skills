@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "example_only": true,
+  "configuration_status": "unconfigured",
+  "business": {
+    "name": null,
+    "approved_website_urls": [],
+    "approved_domains": [],
+    "preferred_languages": [],
+    "tone": "Warm, direct, helpful, and honest about being an AI assistant when relevant.",
+    "support_timezone": null,
+    "support_hours": [],
+    "response_commitment_reference": null
+  },
+  "owner": {
+    "authenticated_principal_reference": null,
+    "mobile_owner_reference": null,
+    "approval_channel_reference": null,
+    "identity_verification_status": "unconfigured"
+  },
+  "knowledge": {
+    "active": false,
+    "status": "unconfigured",
+    "source_references": [],
+    "business_policy_reference": null,
+    "product_catalog_reference": null,
+    "inventory_source_reference": null,
+    "order_system_reference": null,
+    "freshness_policy_reference": null,
+    "coverage_report_reference": null
+  },
+  "channels": {
+    "whatsapp": {
+      "active": false,
+      "connection_status": "unconfigured",
+      "connection_reference": null,
+      "account_reference": null,
+      "account_type": null,
+      "operating_mode": "draft_and_exact_owner_approval",
+      "reading_authorization_reference": null,
+      "drafting_authorization_reference": null,
+      "delivery_enabled": false
+    },
+    "tawkto": {
+      "active": false,
+      "connection_status": "unconfigured",
+      "connection_reference": null,
+      "property_reference": null,
+      "operating_mode": "observe_and_draft",
+      "reading_authorization_reference": null,
+      "drafting_authorization_reference": null,
+      "live_support_authorization_reference": null,
+      "permitted_live_intents": [],
+      "permitted_live_actions": [],
+      "verified_send_path_reference": null,
+      "delivery_enabled": false
+    },
+    "outlook": {
+      "active": false,
+      "connection_status": "unconfigured",
+      "connection_reference": null,
+      "mailbox_reference": null,
+      "account_type": null,
+      "included_folder_references": [],
+      "operating_mode": "draft_only",
+      "reading_authorization_reference": null,
+      "drafting_authorization_reference": null,
+      "delivery_enabled": false
+    }
+  },
+  "handoff": {
+    "active": false,
+    "status": "unconfigured",
+    "destination_references": [],
+    "notification_authorization_reference": null,
+    "ownership_store_reference": null,
+    "escalation_policy_reference": null
+  },
+  "devices": {
+    "required_surfaces": ["mobile", "desktop", "web"],
+    "shared_state_reference": null,
+    "mobile": {"active": false, "status": "unconfigured", "verified_workflow_reference": null},
+    "desktop": {"active": false, "status": "unconfigured", "verified_workflow_reference": null},
+    "web": {"active": false, "status": "unconfigured", "verified_workflow_reference": null}
+  },
+  "runtime": {
+    "active": false,
+    "status": "unconfigured",
+    "execution_mode": "unconfigured",
+    "worker_reference": null,
+    "durable_state_reference": null,
+    "secret_configuration_reference": null,
+    "last_successful_run_at": null,
+    "health_report_reference": null
+  },
+  "privacy": {
+    "status": "unconfigured",
+    "retention_policy_reference": null,
+    "access_policy_reference": null,
+    "cross_channel_identity_mapping_reference": null
+  },
+  "reporting": {
+    "status": "unconfigured",
+    "report_timezone": null,
+    "report_destination_reference": null,
+    "reporting_authorization_reference": null
+  }
+}

@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse On-Page SEO
+  short_description: Improve page relevance, metadata, and internal links
+  default_prompt: Use $muse-onpage-seo to audit and improve a page with a testable
+    change plan.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

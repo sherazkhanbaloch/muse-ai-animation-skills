@@ -1,0 +1,17 @@
+{
+  "schema_version": "1",
+  "channel": "whatsapp",
+  "account_ref": "fictional-business-account",
+  "conversation_ref": "fictional-conversation",
+  "recipient_refs": ["fictional-customer-id"],
+  "reply_to_ref": "fictional-inbound-message",
+  "draft_ref": "fictional-draft",
+  "draft_version": 1,
+  "context_anchor_ref": "fictional-inbound-message",
+  "rendered_payload": {
+    "type": "text",
+    "to": "fictional-customer-id",
+    "text": {"body": "Could you share the product model so I can check the correct specifications?", "preview_url": false}
+  },
+  "attachment_manifest": []
+}

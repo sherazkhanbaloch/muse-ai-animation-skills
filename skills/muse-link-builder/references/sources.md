@@ -1,0 +1,17 @@
+# Official source register
+
+Checked: 2026-12-09. Reopen the relevant primary source when a policy, platform behavior, or acceptance requirement affects a live action. These notes concern Google where stated; they do not describe every engine or publisher.
+
+| Source | Use and limits | Refresh trigger |
+| --- | --- | --- |
+| [Google Search spam policies — link spam](https://developers.google.com/search/docs/essentials/spam-policies#link-spam) | Assess schemes intended to manipulate ranking, including automated links, low-quality directories, and manipulative comments. Keep useful authentic submissions separate from a mass link scheme. | New campaign method, bulk-link offer, paid proposal, policy change |
+| [Google: qualify outbound links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) | Record paid, user-generated, and other qualified relationships accurately. `sponsored` is preferred for paid links; `nofollow` remains acceptable. Actual `rel` values are observations, not ranking guarantees. | Paid/UGC action, markup recommendation, changed publisher terms |
+| [Google: link best practices](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) | Inspect actual anchor elements and usable `href` values, including rendered markup when applicable. Record useful link context and anchor text. Do not equate a plain-text URL with a crawlable link. | Verification method or JavaScript rendering changes |
+| [Google: block indexing with noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing) | Distinguish an observed meta/header indexing instruction from a public-page or crawl check. Google must be able to crawl a page to discover its `noindex` rule. | Indexability diagnosis or robots directive change |
+| [Google: robots.txt introduction](https://developers.google.com/search/docs/crawling-indexing/robots/intro) | Treat robots.txt as crawl control. A disallowed URL can still appear in search; crawl access alone does not establish indexing. | Crawler-access diagnosis, unavailable page, robots change |
+| [Search Console: Links report](https://support.google.com/webmasters/answer/9049606?hl=en) | The report samples links, groups/deduplicates data, can include removed historical links, and does not identify `nofollow`. Verify current placements on the source page. | Search Console import or claim of missing/lost links |
+| [Google Business Profile: business representation](https://support.google.com/business/answer/3038177?hl=en) | Check actual eligibility, business identity, location/category, duplicate, and field requirements. Route broader local presence work to Muse Local SEO. These requirements are specific to this platform. | Google profile create/claim/update, changed business details |
+
+For a particular publisher, directory, association, community, or profile platform, add its actual current submission rules, terms, help page, pricing, and moderation guidance to the campaign evidence. Do not invent universal field rules or infer permission from a third-party backlink list.
+
+Record source URL, observation time, relevant requirement, platform/market scope, and uncertainty with each campaign-specific decision. Do not reproduce long policy extracts. The workflow and queue design are operational recommendations; the linked sources support the specific search/platform claims above.

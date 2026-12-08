@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "site_origin": "https://example.com",
+  "url_prefix": "/tools",
+  "max_age_days": 30,
+  "required_fields": [
+    "input_unit",
+    "output_unit",
+    "formula"
+  ],
+  "provenance": {
+    "name": "Fictional fixture dataset only",
+    "source_ref": "https://example.com/fixture-source",
+    "reuse_basis": "Demonstration only; replace before any real program",
+    "owner": "Example fixture",
+    "refresh_method": "Replace with a verified data process"
+  },
+  "template": {
+    "version": "example-1",
+    "reviewed": false,
+    "review_evidence": null
+  },
+  "records": [
+    {
+      "id": "demo-1",
+      "slug": "kilometres-to-metres",
+      "title": "Kilometres to metres",
+      "summary": "Convert a distance stated in kilometres to metres.",
+      "unique_value": "Use the exact conversion with an explicit unit label.",
+      "facts": {
+        "input_unit": "km",
+        "output_unit": "m",
+        "formula": "metres = kilometres * 1000"
+      },
+      "source_refs": [
+        "https://example.com/fixture-source"
+      ],
+      "updated_at": "2026-12-09",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_ref": null
+      }
+    },
+    {
+      "id": "demo-2",
+      "slug": "hours-to-minutes",
+      "title": "Hours to minutes",
+      "summary": "Convert a duration stated in hours to minutes.",
+      "unique_value": "Use a duration conversion while keeping time units explicit.",
+      "facts": {
+        "input_unit": "h",
+        "output_unit": "min",
+        "formula": "minutes = hours * 60"
+      },
+      "source_refs": [
+        "https://example.com/fixture-source"
+      ],
+      "updated_at": "2026-12-09",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_ref": null
+      }
+    }
+  ]
+}

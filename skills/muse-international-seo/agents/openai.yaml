@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse International SEO
+  short_description: Plan locales, hreflang, and multilingual discovery
+  default_prompt: Use $muse-international-seo to design and validate my multilingual
+    SEO setup.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

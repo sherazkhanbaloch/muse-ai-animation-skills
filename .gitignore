@@ -8,3 +8,8 @@ Thumbs.db
 .env
 .env.*
 projects/
+campaigns/
+private/
+credentials/
+.muse-dot-install.lock
+.muse-dot-stage-*/

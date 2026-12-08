@@ -1,0 +1,14 @@
+interface:
+  display_name: Dot Support Director
+  short_description: Coordinate customer support across all channels
+  default_prompt: Use $dot-support-director to prepare customer support across WhatsApp,
+    Tawk.to, and Outlook.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
