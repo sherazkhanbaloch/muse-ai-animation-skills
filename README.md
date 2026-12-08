@@ -10,7 +10,7 @@ Muse is the agent's name. These workflows do not depend on a public service name
 
 ### Install with the Skills CLI
 
-With Node.js and npm available, run:
+Use Node.js **22.20 or newer** with npm, then run this command from your project directory. See the [current CLI requirements](https://github.com/vercel-labs/skills#install-a-skill):
 
 ```bash
 npx skills add sherazkhanbaloch/muse-ai-animation-skills
