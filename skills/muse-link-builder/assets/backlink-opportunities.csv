@@ -1,4 +1,0 @@
-opportunity_url,target_url,anchor_text,opportunity_type,recipient,account_ref,notes
-https://example.org/directory,https://example.com/,Example Business,directory,,business-owner,"Fictional example: inspect relevance and existing listing before submitting."
-https://example.org/resources,https://example.com/guide,Example guide,resource,,,"Fictional example: identify a permitted resource submission route."
-https://example.org/editorial,https://example.com/research,Original research,editorial,editor@example.org,,"Fictional example: draft first; sending requires explicit campaign send authority."

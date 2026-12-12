@@ -1,8 +1,0 @@
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {"@type": "Organization", "@id": "https://example.org/#organization", "name": "Example Company", "url": "https://example.org/"},
-    {"@type": "WebSite", "@id": "https://example.org/#website", "url": "https://example.org/", "name": "Example Website", "publisher": {"@id": "https://example.org/#organization"}},
-    {"@type": "WebPage", "@id": "https://example.org/guide/#webpage", "url": "https://example.org/guide/", "name": "Example guide", "isPartOf": {"@id": "https://example.org/#website"}}
-  ]
-}
